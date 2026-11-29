@@ -1,0 +1,13 @@
+{
+  "name": "Switch",
+  "description": "Тумблер вкл/выкл для напоминаний и настроек доступности",
+  "anatomy": ["row", "label", "track", "thumb"],
+  "variants": { "size": { "type": "enum", "values": ["md"], "default": "md" } },
+  "props": { "id": "string", "label": "string", "checked": "boolean", "disabled": "boolean", "onToggle": "(val: boolean) => void" },
+  "states": ["off", "on", "hover", "focus-visible", "disabled"],
+  "spacing": { "trackWidth": 44, "trackHeight": 24, "thumbSize": 18, "padding": 3 },
+  "typography": { "label": { "token": "text-sm-regular", "font": "Inter", "size": 14, "weight": 400, "lineHeight": 20 } },
+  "color": { "off": { "track": "#768393", "thumb": "#FFFFFF" }, "on": { "track": "#1E6F6B", "thumb": "#FFFFFF" } },
+  "behavior": { "transition": "transform 150ms cubic-bezier(0.4, 0, 0.2, 1)" },
+  "accessibility": { "role": "switch", "ariaChecked": "boolean", "keyboard": { "Space": "toggle", "Enter": "toggle" } }
+}

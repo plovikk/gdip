@@ -1,0 +1,39 @@
+{
+  "name": "Header",
+  "description": "Глобальная шапка платформы MindMetric",
+  "anatomy": ["skipLink", "container", "brandLink", "navList", "actionsGroup", "authButtons", "userAvatarButton?", "mobileMenuButton"],
+  "variants": {
+    "mode": { "type": "enum", "values": ["guest", "authenticated", "focus-session"], "default": "guest" },
+    "breakpoint": { "type": "enum", "values": ["desktop", "tablet", "mobile"], "default": "desktop" }
+  },
+  "props": {
+    "activePath": "string",
+    "userInitials": "string?",
+    "userName": "string?",
+    "sessionExitLabel": "string? (напр. 'Прервать чекап' или 'Выйти из практики')",
+    "onOpenMobileDrawer": "() => void"
+  },
+  "states": ["default", "scrolled", "drawer-open", "focus-visible"],
+  "spacing": {
+    "desktop": { "height": 72, "paddingX": 32, "navGap": 28, "actionsGap": 12 },
+    "mobile": { "height": 64, "paddingX": 16, "actionsGap": 8 }
+  },
+  "typography": {
+    "brand": { "token": "heading-brand", "font": "Inter", "size": 18, "weight": 700, "lineHeight": 24 },
+    "navItem": { "token": "text-sm-medium", "font": "Inter", "size": 14, "weight": 500, "lineHeight": 20 }
+  },
+  "color": {
+    "default": { "bg": "color/surface/card (#FFFFFF)", "borderBottom": "color/border/card (#D8E6E2)", "link": "color/text/primary (#18232C)", "linkActive": "color/brand/primary (#1E6F6B)" }
+  },
+  "behavior": {
+    "position": "sticky; top: 0; z-index: token:z-index/sticky",
+    "scrolledShadow": "shadow/sm",
+    "mobileDrawerTransition": "transform 200ms ease-out"
+  },
+  "accessibility": {
+    "landmark": "<header> + <nav aria-label='Основная навигация'>",
+    "skipLinkFirst": true,
+    "activeLinkAttr": "aria-current='page'",
+    "avatarAriaLabel": "Меню профиля: {userName}"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Checkbox",
+  "description": "Флажок выбора в фильтрах каталога и настройках анонимности",
+  "anatomy": ["labelWrapper", "hitArea", "box", "checkIcon", "labelText"],
+  "variants": { "size": { "type": "enum", "values": ["md"], "default": "md" } },
+  "props": { "id": "string", "label": "string", "checked": "boolean", "disabled": "boolean", "onChange": "(checked: boolean) => void" },
+  "states": ["unchecked", "checked", "hover", "focus-visible", "disabled"],
+  "spacing": { "hitArea": "44x44px (или padding вокруг 20x20 box)", "gap": 10 },
+  "typography": { "label": { "token": "text-sm-regular", "font": "Inter", "size": 14, "weight": 400, "lineHeight": 20 } },
+  "color": { "unchecked": { "bg": "#FFFFFF", "border": "#768393" }, "checked": { "bg": "#1E6F6B", "border": "#1E6F6B", "icon": "#FFFFFF" } },
+  "behavior": { "transition": "background-color 120ms ease, border-color 120ms ease" },
+  "accessibility": { "nativeElement": "<input type='checkbox'>", "keyboard": { "Space": "toggle" } }
+}

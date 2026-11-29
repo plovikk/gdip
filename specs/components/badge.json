@@ -1,0 +1,21 @@
+{
+  "name": "Badge",
+  "description": "Статусные, временные и категориальные метки (7 мин, Умеренный, Профессиональный стресс)",
+  "anatomy": ["container", "leadingIcon?", "text"],
+  "variants": {
+    "tone": { "type": "enum", "values": ["mint", "neutral", "warning", "danger", "outline"], "default": "mint" },
+    "size": { "type": "enum", "values": ["sm", "md"], "default": "sm" }
+  },
+  "props": { "label": "string", "icon": "ReactNode?" },
+  "states": ["default"],
+  "spacing": { "sm": { "paddingY": 4, "paddingX": 10, "gap": 6 }, "md": { "paddingY": 6, "paddingX": 12, "gap": 6 } },
+  "typography": { "sm": { "token": "text-xs-semibold", "font": "Inter", "size": 12, "weight": 600, "lineHeight": 16 } },
+  "color": {
+    "mint": { "bg": "#E0F7F4", "fg": "#1E6F6B", "border": "transparent" },
+    "warning": { "bg": "#FEF3C7", "fg": "#92400E", "border": "transparent" },
+    "danger": { "bg": "#B91C1C", "fg": "#FFFFFF", "border": "transparent" },
+    "neutral": { "bg": "#F1F5F9", "fg": "#18232C", "border": "#CBD5E1" }
+  },
+  "behavior": { "nonInteractive": true },
+  "accessibility": { "decorativeIconsHidden": true, "contrastMin": "4.5:1" }
+}

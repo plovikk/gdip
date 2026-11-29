@@ -1,0 +1,17 @@
+{
+  "name": "Alert",
+  "description": "Предупреждающие, информационные и кризисные плашки (112, дисклеймер)",
+  "anatomy": ["container", "icon", "content", "title?", "body"],
+  "variants": { "tone": { "type": "enum", "values": ["info", "warning", "danger"], "default": "info" } },
+  "props": { "tone": "'info' | 'warning' | 'danger'", "title": "string?", "children": "ReactNode", "isLive": "boolean" },
+  "states": ["default"],
+  "spacing": { "paddingY": 14, "paddingX": 18, "gap": 12 },
+  "typography": { "body": { "token": "text-sm-regular", "font": "Inter", "size": 14, "weight": 400, "lineHeight": 20 } },
+  "color": {
+    "info": { "bg": "#E0F7F4", "border": "#99D5CE", "fg": "#18232C" },
+    "warning": { "bg": "#FEF3C7", "border": "#F59E0B", "fg": "#92400E" },
+    "danger": { "bg": "#FEF2F2", "border": "#FCA5A5", "fg": "#B91C1C" }
+  },
+  "behavior": { "staticOrLive": "isLive=true attaches role='alert'" },
+  "accessibility": { "role": "note (static) | alert (dynamic)", "iconHidden": true }
+}

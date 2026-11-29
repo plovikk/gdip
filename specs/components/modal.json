@@ -1,0 +1,47 @@
+{
+  "name": "Modal",
+  "description": "Модальное окно подтверждения и диалогов MindMetric",
+  "anatomy": ["backdrop", "dialogBox", "headerIcon?", "title", "description", "bodySlot?", "footerActions"],
+  "variants": {
+    "intent": { "type": "enum", "values": ["confirm-danger", "info", "form"], "default": "info" },
+    "size": { "type": "enum", "values": ["sm", "md"], "default": "sm" }
+  },
+  "props": {
+    "open": "boolean",
+    "title": "string (required)",
+    "description": "string",
+    "confirmLabel": "string",
+    "cancelLabel": "string",
+    "isSubmitting": "boolean",
+    "errorMessage": "string?",
+    "onClose": "() => void",
+    "onConfirm": "() => void"
+  },
+  "states": ["closed", "opening", "open", "focus-visible", "submitting", "error"],
+  "spacing": {
+    "sm": { "maxWidth": 440, "padding": 24, "contentGap": 12, "actionsGap": 12 },
+    "md": { "maxWidth": 560, "padding": 28, "contentGap": 16, "actionsGap": 12 }
+  },
+  "typography": {
+    "title": { "token": "heading-h2", "font": "Inter", "size": 22, "weight": 700, "lineHeight": 28 },
+    "description": { "token": "text-md-regular", "font": "Inter", "size": 15, "weight": 400, "lineHeight": 22 }
+  },
+  "color": {
+    "default": { "backdrop": "rgba(24, 35, 44, 0.55)", "bg": "color/surface/card (#FFFFFF)", "border": "color/brand/primary (#1E6F6B)", "title": "color/text/primary (#18232C)", "text": "color/text/secondary (#4A5568)" }
+  },
+  "behavior": {
+    "enterAnimation": "opacity 0->1 + scale(0.96->1) 180ms ease-out",
+    "closeOnEscape": true,
+    "closeOnBackdropClick": "false for confirm-danger, true for info",
+    "scrollLock": true
+  },
+  "accessibility": {
+    "role": "alertdialog (for confirm-danger) | dialog",
+    "ariaModal": true,
+    "ariaLabelledBy": "title.id",
+    "ariaDescribedBy": "description.id",
+    "focusTrap": true,
+    "restoreFocusOnClose": true,
+    "initialFocus": "cancelButton (safe default)"
+  }
+}

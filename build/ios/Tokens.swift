@@ -1,0 +1,106 @@
+
+//
+// Tokens.swift
+//
+
+// Do not edit directly, this file was auto-generated.
+
+
+import UIKit
+
+public class MindMetricTokens {
+    public static let breakpoint2xl = CGFloat(23040.00)
+    public static let breakpointLg = CGFloat(16384.00)
+    public static let breakpointMd = CGFloat(12288.00)
+    public static let breakpointSm = CGFloat(6000.00)
+    public static let breakpointXl = CGFloat(20480.00)
+    public static let colorAccentCta = UIColor(red: 0.867, green: 0.420, blue: 0.125, alpha: 1)
+    public static let colorPrimaryBase = UIColor(red: 0.173, green: 0.478, blue: 0.482, alpha: 1)
+    public static let colorPrimaryDark = UIColor(red: 0.114, green: 0.310, blue: 0.314, alpha: 1)
+    public static let colorPrimaryLight = UIColor(red: 0.902, green: 1.000, blue: 0.980, alpha: 1)
+    public static let colorSecondaryBase = UIColor(red: 0.192, green: 0.592, blue: 0.584, alpha: 1)
+    public static let colorSecondaryDark = UIColor(red: 0.137, green: 0.306, blue: 0.322, alpha: 1)
+    public static let colorSecondaryLight = UIColor(red: 0.698, green: 0.961, blue: 0.918, alpha: 1)
+    public static let colorSemanticError = UIColor(red: 0.773, green: 0.188, blue: 0.188, alpha: 1)
+    public static let colorSemanticInfo = UIColor(red: 0.192, green: 0.510, blue: 0.808, alpha: 1)
+    public static let colorSemanticSuccess = UIColor(red: 0.184, green: 0.522, blue: 0.353, alpha: 1)
+    public static let colorSemanticWarning = UIColor(red: 0.839, green: 0.620, blue: 0.180, alpha: 1)
+    public static let colorSurfaceBorder = UIColor(red: 0.886, green: 0.910, blue: 0.941, alpha: 1)
+    public static let colorSurfaceCanvas = UIColor(red: 0.973, green: 0.976, blue: 0.980, alpha: 1)
+    public static let colorSurfaceCard = UIColor(red: 1.000, green: 1.000, blue: 1.000, alpha: 1)
+    public static let colorTextInverse = UIColor(red: 1.000, green: 1.000, blue: 1.000, alpha: 1)
+    public static let colorTextMuted = UIColor(red: 0.443, green: 0.502, blue: 0.588, alpha: 1)
+    public static let colorTextPrimary = UIColor(red: 0.102, green: 0.125, blue: 0.173, alpha: 1)
+    public static let colorTextSecondary = UIColor(red: 0.290, green: 0.333, blue: 0.408, alpha: 1)
+    public static let fontSizeBase = CGFloat(256.00)
+    public static let fontSizeH1 = CGFloat(784.00)
+    public static let fontWeightBold = 700
+    public static let fontWeightRegular = 400
+    public static let inter10MediumLetterSpacing = CGFloat(0.00)
+    public static let inter10MediumParagraphIndent = CGFloat(0.00)
+    public static let inter10MediumParagraphSpacing = CGFloat(0.00)
+    public static let inter13RegularLetterSpacing = CGFloat(0.00)
+    public static let inter13RegularParagraphIndent = CGFloat(0.00)
+    public static let inter13RegularParagraphSpacing = CGFloat(0.00)
+    public static let inter14MediumLetterSpacing = CGFloat(0.00)
+    public static let inter14MediumParagraphIndent = CGFloat(0.00)
+    public static let inter14MediumParagraphSpacing = CGFloat(0.00)
+    public static let inter14RegularLetterSpacing = CGFloat(0.00)
+    public static let inter14RegularParagraphIndent = CGFloat(0.00)
+    public static let inter14RegularParagraphSpacing = CGFloat(0.00)
+    public static let inter16MediumLetterSpacing = CGFloat(0.00)
+    public static let inter16MediumParagraphIndent = CGFloat(0.00)
+    public static let inter16MediumParagraphSpacing = CGFloat(0.00)
+    public static let inter16RegularLetterSpacing = CGFloat(0.00)
+    public static let inter16RegularParagraphIndent = CGFloat(0.00)
+    public static let inter16RegularParagraphSpacing = CGFloat(0.00)
+    public static let inter25SemiBoldLetterSpacing = CGFloat(-16.00)
+    public static let inter25SemiBoldParagraphIndent = CGFloat(0.00)
+    public static let inter25SemiBoldParagraphSpacing = CGFloat(0.00)
+    public static let inter31SemiBoldLetterSpacing = CGFloat(-32.00)
+    public static let inter31SemiBoldParagraphIndent = CGFloat(0.00)
+    public static let inter31SemiBoldParagraphSpacing = CGFloat(0.00)
+    public static let inter39BoldLetterSpacing = CGFloat(-32.00)
+    public static let inter39BoldParagraphIndent = CGFloat(0.00)
+    public static let inter39BoldParagraphSpacing = CGFloat(0.00)
+    public static let inter49BoldLetterSpacing = CGFloat(-32.00)
+    public static let inter49BoldParagraphIndent = CGFloat(0.00)
+    public static let inter49BoldParagraphSpacing = CGFloat(0.00)
+    public static let inter76BoldLetterSpacing = CGFloat(-32.00)
+    public static let inter76BoldParagraphIndent = CGFloat(0.00)
+    public static let inter76BoldParagraphSpacing = CGFloat(0.00)
+    public static let letterSpacing0 = CGFloat(0.00)
+    public static let letterSpacingTight1 = CGFloat(-16.00)
+    public static let letterSpacingTight2 = CGFloat(-32.00)
+    public static let paragraphIndent0 = CGFloat(0.00)
+    public static let paragraphSpacing0 = CGFloat(0.00)
+    public static let radiusLg = CGFloat(256.00)
+    public static let radiusMd = CGFloat(128.00)
+    public static let radiusSm = CGFloat(64.00)
+    public static let shadowLgBlur = CGFloat(512.00)
+    public static let shadowLgColor = UIColor(red: 0.102, green: 0.125, blue: 0.173, alpha: 0.12156862745098039)
+    public static let shadowLgSpread = CGFloat(-64.00)
+    public static let shadowLgX = CGFloat(0.00)
+    public static let shadowLgY = CGFloat(256.00)
+    public static let shadowMdBlur = CGFloat(320.00)
+    public static let shadowMdColor = UIColor(red: 0.102, green: 0.125, blue: 0.173, alpha: 0.0784313725490196)
+    public static let shadowMdSpread = CGFloat(0.00)
+    public static let shadowMdX = CGFloat(0.00)
+    public static let shadowMdY = CGFloat(128.00)
+    public static let shadowSmBlur = CGFloat(128.00)
+    public static let shadowSmColor = UIColor(red: 0.102, green: 0.125, blue: 0.173, alpha: 0.058823529411764705)
+    public static let shadowSmSpread = CGFloat(0.00)
+    public static let shadowSmX = CGFloat(0.00)
+    public static let shadowSmY = CGFloat(32.00)
+    public static let space2xl = CGFloat(768.00)
+    public static let spaceLg = CGFloat(384.00)
+    public static let spaceMd = CGFloat(256.00)
+    public static let spaceSm = CGFloat(128.00)
+    public static let spaceXl = CGFloat(512.00)
+    public static let zIndexBase = 0
+    public static let zIndexDropdown = 200
+    public static let zIndexModal = 300
+    public static let zIndexSkipLink = 500
+    public static let zIndexSticky = 100
+    public static let zIndexToast = 400
+}

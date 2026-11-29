@@ -1,0 +1,19 @@
+{
+  "name": "Tabs",
+  "description": "Горизонтальные и вертикальные вкладки (страница MBI, дашборд, период графика, настройки)",
+  "anatomy": ["tabList", "tabButton", "activeIndicator", "tabPanel"],
+  "variants": {
+    "orientation": { "type": "enum", "values": ["horizontal", "vertical"], "default": "horizontal" },
+    "appearance": { "type": "enum", "values": ["underline", "pill"], "default": "underline" }
+  },
+  "props": { "items": "Array<{ id: string, label: string, panel: ReactNode }>", "activeId": "string", "onChange": "(id: string) => void", "ariaLabel": "string" },
+  "states": ["default", "hover", "focus-visible", "selected", "disabled"],
+  "spacing": { "tab": { "paddingY": 10, "paddingX": 16, "gap": 8 }, "listGap": 4 },
+  "typography": { "tab": { "token": "text-sm-semibold", "font": "Inter", "size": 14, "weight": 600, "lineHeight": 20 } },
+  "color": {
+    "default": { "fg": "#4A5568", "bg": "transparent", "indicator": "transparent" },
+    "selected": { "fg": "#18232C", "bg": "#E0F7F4 (for pill)", "indicator": "#1E6F6B (2px)" }
+  },
+  "behavior": { "rovingTabindex": true, "transition": "color 150ms ease" },
+  "accessibility": { "roles": "tablist / tab / tabpanel", "keyboard": { "ArrowLeft/Right/Up/Down": "move", "Home/End": "first/last" } }
+}

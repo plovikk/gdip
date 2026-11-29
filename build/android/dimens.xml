@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Do not edit directly, this file was auto-generated.
+-->
+<resources>
+  <dimen name="letter_spacing_0">0.00dp</dimen>
+  <dimen name="letter_spacing_tight_1">-16.00dp</dimen>
+  <dimen name="letter_spacing_tight_2">-32.00dp</dimen>
+  <dimen name="paragraph_spacing_0">0.00dp</dimen>
+  <dimen name="paragraph_indent_0">0.00dp</dimen>
+  <dimen name="inter_10_medium_letter_spacing">0.00dp</dimen>
+  <dimen name="inter_10_medium_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_10_medium_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_13_regular_letter_spacing">0.00dp</dimen>
+  <dimen name="inter_13_regular_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_13_regular_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_14_medium_letter_spacing">0.00dp</dimen>
+  <dimen name="inter_14_medium_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_14_medium_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_14_regular_letter_spacing">0.00dp</dimen>
+  <dimen name="inter_14_regular_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_14_regular_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_16_medium_letter_spacing">0.00dp</dimen>
+  <dimen name="inter_16_medium_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_16_medium_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_16_regular_letter_spacing">0.00dp</dimen>
+  <dimen name="inter_16_regular_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_16_regular_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_25_semi_bold_letter_spacing">-16.00dp</dimen>
+  <dimen name="inter_25_semi_bold_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_25_semi_bold_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_31_semi_bold_letter_spacing">-32.00dp</dimen>
+  <dimen name="inter_31_semi_bold_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_31_semi_bold_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_39_bold_letter_spacing">-32.00dp</dimen>
+  <dimen name="inter_39_bold_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_39_bold_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_49_bold_letter_spacing">-32.00dp</dimen>
+  <dimen name="inter_49_bold_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_49_bold_paragraph_indent">0.00dp</dimen>
+  <dimen name="inter_76_bold_letter_spacing">-32.00dp</dimen>
+  <dimen name="inter_76_bold_paragraph_spacing">0.00dp</dimen>
+  <dimen name="inter_76_bold_paragraph_indent">0.00dp</dimen>
+  <dimen name="shadow_sm_x">0.00dp</dimen>
+  <dimen name="shadow_sm_y">32.00dp</dimen>
+  <dimen name="shadow_sm_blur">128.00dp</dimen>
+  <dimen name="shadow_sm_spread">0.00dp</dimen>
+  <dimen name="shadow_md_x">0.00dp</dimen>
+  <dimen name="shadow_md_y">128.00dp</dimen>
+  <dimen name="shadow_md_blur">320.00dp</dimen>
+  <dimen name="shadow_md_spread">0.00dp</dimen>
+  <dimen name="shadow_lg_x">0.00dp</dimen>
+  <dimen name="shadow_lg_y">256.00dp</dimen>
+  <dimen name="shadow_lg_blur">512.00dp</dimen>
+  <dimen name="shadow_lg_spread">-64.00dp</dimen>
+  <dimen name="breakpoint_sm">6000.00dp</dimen>
+  <dimen name="breakpoint_md">12288.00dp</dimen>
+  <dimen name="breakpoint_lg">16384.00dp</dimen>
+  <dimen name="breakpoint_xl">20480.00dp</dimen>
+  <dimen name="breakpoint_2xl">23040.00dp</dimen>
+  <dimen name="space_sm">128.00dp</dimen>
+  <dimen name="space_md">256.00dp</dimen>
+  <dimen name="space_lg">384.00dp</dimen>
+  <dimen name="space_xl">512.00dp</dimen>
+  <dimen name="space_2xl">768.00dp</dimen>
+  <dimen name="radius_sm">64.00dp</dimen>
+  <dimen name="radius_md">128.00dp</dimen>
+  <dimen name="radius_lg">256.00dp</dimen>
+  <dimen name="font_size_base">256.00dp</dimen>
+  <dimen name="font_size_h1">784.00dp</dimen>
+</resources>

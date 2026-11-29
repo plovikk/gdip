@@ -1,0 +1,49 @@
+{
+  "name": "TestCard",
+  "description": "Карточка психологической методики (тематический аналог CourseCard)",
+  "anatomy": ["container", "headerRow", "durationBadge", "categoryTag", "title", "metaSummary", "description", "actionButton"],
+  "variants": {
+    "layout": { "type": "enum", "values": ["grid", "list", "compact"], "default": "grid" },
+    "showCategory": { "type": "boolean", "default": true }
+  },
+  "props": {
+    "slug": "string",
+    "title": "string",
+    "author": "string",
+    "questionCount": "number",
+    "durationMinutes": "number",
+    "category": "string",
+    "description": "string",
+    "ctaLabel": "string (default: 'Пройти тест')",
+    "loading": "boolean",
+    "isEmpty": "boolean",
+    "error": "string?"
+  },
+  "states": ["default", "hover", "focus-visible", "active", "loading", "empty", "error"],
+  "spacing": {
+    "grid": { "padding": 24, "gap": 12, "ctaMarginTop": 16 },
+    "list": { "paddingY": 18, "paddingX": 24, "gap": 16 },
+    "compact": { "padding": 20, "gap": 10 }
+  },
+  "typography": {
+    "title": { "token": "heading-h3", "font": "Inter", "size": 20, "weight": 700, "lineHeight": 26 },
+    "description": { "token": "text-sm-regular", "font": "Inter", "size": 14, "weight": 400, "lineHeight": 21 },
+    "category": { "token": "text-xs-medium", "font": "Inter", "size": 13, "weight": 500, "lineHeight": 18 }
+  },
+  "color": {
+    "default": { "bg": "color/surface/card (#FFFFFF)", "border": "color/border/card (#D8E6E2)", "title": "color/text/primary (#18232C)", "text": "color/text/secondary (#4A5568)" },
+    "hover": { "border": "color/brand/primary (#1E6F6B)", "shadow": "shadow/md" },
+    "skeleton": { "bg": "color/surface/skeleton (#E2ECE9)" }
+  },
+  "behavior": {
+    "hoverLift": "translateY(-2px) on pointer:fine only",
+    "transition": "transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease",
+    "titleClamp": "none (полный перенос без обрезки)"
+  },
+  "accessibility": {
+    "containerTag": "article",
+    "ctaAriaLabel": "Пройти тест: {title}",
+    "decorativeIconsHidden": true,
+    "focusVisible": true
+  }
+}

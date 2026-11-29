@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Do not edit directly, this file was auto-generated.
+-->
+<resources>
+  <color name="shadow_sm_color">#0f1a202c</color>
+  <color name="shadow_md_color">#141a202c</color>
+  <color name="shadow_lg_color">#1f1a202c</color>
+  <color name="color_surface_canvas">#fff8f9fa</color>
+  <color name="color_surface_card">#ffffffff</color>
+  <color name="color_surface_border">#ffe2e8f0</color>
+  <color name="color_text_primary">#ff1a202c</color>
+  <color name="color_text_secondary">#ff4a5568</color>
+  <color name="color_text_muted">#ff718096</color>
+  <color name="color_text_inverse">#ffffffff</color>
+  <color name="color_primary_base">#ff2c7a7b</color>
+  <color name="color_primary_light">#ffe6fffa</color>
+  <color name="color_primary_dark">#ff1d4f50</color>
+  <color name="color_secondary_base">#ff319795</color>
+  <color name="color_secondary_light">#ffb2f5ea</color>
+  <color name="color_secondary_dark">#ff234e52</color>
+  <color name="color_accent_cta">#ffdd6b20</color>
+  <color name="color_semantic_success">#ff2f855a</color>
+  <color name="color_semantic_warning">#ffd69e2e</color>
+  <color name="color_semantic_error">#ffc53030</color>
+  <color name="color_semantic_info">#ff3182ce</color>
+</resources>

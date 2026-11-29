@@ -1,0 +1,13 @@
+{
+  "name": "Footer",
+  "description": "Глобальный тёмный подвал MindMetric с правовой информацией и декларацией доступности",
+  "anatomy": ["container", "brandColumn", "disclaimer", "emergencyLine", "linkColumns(3)", "copyright"],
+  "variants": { "locale": { "type": "enum", "values": ["ru"], "default": "ru" } },
+  "props": { "columns": "Array<{ heading: string, links: Array<{ label: string, href: string }> }>" },
+  "states": ["default", "link-hover", "link-focus-visible"],
+  "spacing": { "paddingY": 48, "paddingX": 32, "columnGap": 40 },
+  "typography": { "heading": { "token": "text-xs-semibold", "font": "Inter", "size": 12, "weight": 600, "lineHeight": 16 }, "link": { "token": "text-sm-regular", "font": "Inter", "size": 14, "weight": 400, "lineHeight": 22 } },
+  "color": { "default": { "bg": "#131E24", "heading": "#94A3B8", "link": "#CBD5E1", "brand": "#FFFFFF" } },
+  "behavior": { "linkHover": "color: #FFFFFF; text-decoration: underline" },
+  "accessibility": { "landmark": "<footer>", "accessibilityLink": "/accessibility ('Декларация доступности (WCAG 2.2 AA)')" }
+}

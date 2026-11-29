@@ -1,0 +1,48 @@
+{
+  "name": "Button",
+  "description": "Основная кнопка действия и навигации MindMetric",
+  "anatomy": ["container", "leftIcon?", "label", "rightIcon?", "spinner?"],
+  "variants": {
+    "variant": { "type": "enum", "values": ["primary", "cta-hero", "secondary", "ghost", "danger"], "default": "primary" },
+    "size": { "type": "enum", "values": ["sm", "md", "lg"], "default": "md" },
+    "fullWidth": { "type": "boolean", "default": false },
+    "iconOnly": { "type": "boolean", "default": false }
+  },
+  "props": {
+    "children": "ReactNode",
+    "type": "'button' | 'submit' | 'reset'",
+    "disabled": "boolean",
+    "loading": "boolean",
+    "ariaLabel": "string (обязателен при iconOnly=true)",
+    "onClick": "() => void"
+  },
+  "states": ["default", "hover", "focus-visible", "active", "disabled", "loading"],
+  "spacing": {
+    "sm": { "paddingY": 8, "paddingX": 14, "gap": 6, "minHeight": 36 },
+    "md": { "paddingY": 10, "paddingX": 18, "gap": 8, "minHeight": 44 },
+    "lg": { "paddingY": 14, "paddingX": 24, "gap": 10, "minHeight": 48 }
+  },
+  "typography": {
+    "sm": { "token": "text-sm-semibold", "font": "Inter", "size": 13, "weight": 600, "lineHeight": 18 },
+    "md": { "token": "text-md-semibold", "font": "Inter", "size": 14, "weight": 600, "lineHeight": 20 },
+    "lg": { "token": "text-lg-semibold", "font": "Inter", "size": 15, "weight": 600, "lineHeight": 22 }
+  },
+  "color": {
+    "primary": { "bg": "color/brand/primary (#1E6F6B)", "fg": "color/text/inverse (#FFFFFF)", "border": "transparent" },
+    "cta-hero": { "bg": "color/brand/cta (#B3470B)", "fg": "color/text/inverse (#FFFFFF)", "border": "transparent" },
+    "secondary": { "bg": "color/surface/card (#FFFFFF)", "fg": "color/brand/primary (#1E6F6B)", "border": "color/brand/primary (#1E6F6B)" },
+    "ghost": { "bg": "transparent", "fg": "color/brand/primary (#1E6F6B)", "border": "transparent" },
+    "danger": { "bg": "color/status/danger (#B91C1C)", "fg": "color/text/inverse (#FFFFFF)", "border": "transparent" }
+  },
+  "behavior": {
+    "transition": "all 150ms cubic-bezier(0.4, 0, 0.2, 1)",
+    "activeScale": "scale(0.98)",
+    "focusRing": "3px solid token:color/brand/primary, offset 2px"
+  },
+  "accessibility": {
+    "role": "button",
+    "minTouchTarget": "44x44px",
+    "ariaBusyWhenLoading": true,
+    "keyboard": { "Enter": "activate", "Space": "activate" }
+  }
+}

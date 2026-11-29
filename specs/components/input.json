@@ -1,0 +1,47 @@
+{
+  "name": "Input",
+  "description": "Поле ввода текста, email, пароля и поиска с горячей клавишей",
+  "anatomy": ["wrapper", "label", "fieldContainer", "leftIcon?", "inputElement", "rightSlot?", "hint?", "errorMessage?"],
+  "variants": {
+    "kind": { "type": "enum", "values": ["text", "email", "password", "search"], "default": "text" },
+    "size": { "type": "enum", "values": ["md", "lg"], "default": "md" }
+  },
+  "props": {
+    "id": "string (required)",
+    "label": "string (required)",
+    "placeholder": "string",
+    "value": "string",
+    "autoComplete": "string",
+    "hint": "string",
+    "error": "string",
+    "disabled": "boolean",
+    "readOnly": "boolean",
+    "shortcutBadge": "string (напр. '⌘ K')"
+  },
+  "states": ["default", "hover", "focus-visible", "filled", "error", "disabled", "readonly"],
+  "spacing": {
+    "md": { "paddingY": 10, "paddingX": 14, "gap": 8, "labelGap": 6, "minHeight": 44 },
+    "lg": { "paddingY": 14, "paddingX": 16, "gap": 10, "labelGap": 6, "minHeight": 50 }
+  },
+  "typography": {
+    "label": { "token": "text-sm-semibold", "font": "Inter", "size": 14, "weight": 600, "lineHeight": 20 },
+    "input": { "token": "text-md-regular", "font": "Inter", "size": 15, "weight": 400, "lineHeight": 22 },
+    "helper": { "token": "text-xs-regular", "font": "Inter", "size": 13, "weight": 400, "lineHeight": 18 }
+  },
+  "color": {
+    "default": { "bg": "color/surface/card (#FFFFFF)", "fg": "color/text/primary (#18232C)", "placeholder": "color/text/muted (#5E6D7E)", "border": "color/border/input (#768393)" },
+    "error": { "bg": "color/surface/card (#FFFFFF)", "fg": "color/text/primary (#18232C)", "border": "color/status/danger (#B91C1C)", "errorText": "color/status/danger (#B91C1C)" },
+    "disabled": { "bg": "color/surface/muted (#F1F5F9)", "fg": "color/text/muted (#5E6D7E)", "border": "color/border/subtle (#CBD5E1)" }
+  },
+  "behavior": {
+    "transition": "border-color 150ms ease, box-shadow 150ms ease",
+    "focusRing": "3px solid token:color/brand/primary, offset 1px",
+    "allowPaste": true
+  },
+  "accessibility": {
+    "labelBinding": "htmlFor === input.id",
+    "ariaInvalidOnError": true,
+    "ariaDescribedBy": "ids of hint and errorMessage",
+    "errorRole": "alert"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "BreathingWidget",
+  "description": "Тренажёр «Квадратное дыхание 4-4-4-4» с таймером и контролами",
+  "anatomy": ["container", "phaseCircle", "phaseLabel", "countdownNumber", "subHint", "controlsBar", "pauseButton", "durationSelector", "soundToggle", "liveAnnouncer"],
+  "variants": { "mode": { "type": "enum", "values": ["preview", "player"], "default": "player" } },
+  "props": { "durationMinutes": "2 | 3 | 5", "isPlaying": "boolean", "soundEnabled": "boolean", "reducedMotion": "boolean" },
+  "states": ["paused", "inhale", "hold-1", "exhale", "hold-2", "completed"],
+  "spacing": { "circleDiameter": "min(280px, 78vw)", "controlsGap": 10, "controlsPadding": 12 },
+  "typography": { "countdown": { "token": "display-timer", "font": "Inter", "size": 48, "weight": 700, "lineHeight": 52 }, "phase": { "token": "text-xs-bold", "font": "Inter", "size": 12, "weight": 700, "lineHeight": 16 } },
+  "color": { "circle": { "bg": "radial-gradient(#B8DDD9, #7AB3AE)", "border": "#1E6F6B", "fg": "#18232C" } },
+  "behavior": { "phaseDurationMs": 4000, "respectsPrefersReducedMotion": true },
+  "accessibility": { "liveRegion": "aria-live='polite' announces phase transitions only (not every second)", "pauseRequired": true }
+}

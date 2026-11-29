@@ -1,0 +1,16 @@
+{
+  "name": "LikertScale",
+  "description": "7-балльная шкала частоты ответа при прохождении опросника (1 Никогда — 7 Ежедневно)",
+  "anatomy": ["fieldset", "legend", "optionsGrid", "optionCard", "numberCircle", "optionLabel", "shortcutHint", "liveSelectionStatus"],
+  "variants": { "points": { "type": "enum", "values": [4, 5, 7], "default": 7 } },
+  "props": { "questionId": "string", "legend": "string", "options": "Array<{ value: number, label: string }>", "selectedValue": "number?", "enableNumberShortcuts": "boolean", "onSelect": "(val: number) => void" },
+  "states": ["default", "hover", "focus-visible", "selected", "disabled"],
+  "spacing": { "desktop": { "columns": 7, "cardPadding": 12, "gap": 0 }, "mobile": { "columns": 1, "cardPadding": 14, "gap": 8 } },
+  "typography": { "number": { "token": "text-sm-bold", "font": "Inter", "size": 14, "weight": 700, "lineHeight": 20 }, "label": { "token": "text-sm-medium", "font": "Inter", "size": 14, "weight": 500, "lineHeight": 18 } },
+  "color": {
+    "default": { "bg": "#FFFFFF", "border": "#D8E6E2", "circleBg": "#F1F5F9", "fg": "#18232C" },
+    "selected": { "bg": "#E0F7F4", "border": "#1E6F6B", "circleBg": "#1E6F6B", "circleFg": "#FFFFFF", "fg": "#1E6F6B" }
+  },
+  "behavior": { "scopedShortcuts": "Keys 1..7 active only inside scale container", "transition": "all 120ms ease" },
+  "accessibility": { "role": "radiogroup + radio (or native fieldset + input[type=radio])", "liveRegion": "role='status' announces selected option" }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Accordion",
+  "description": "Раскрывающийся список вопросов и ответов (FAQ на странице кризисной помощи)",
+  "anatomy": ["itemCard", "heading", "triggerButton", "toggleIcon", "panelRegion"],
+  "variants": { "allowMultiple": { "type": "boolean", "default": true } },
+  "props": { "items": "Array<{ id: string, question: string, answer: ReactNode }>", "expandedIds": "string[]" },
+  "states": ["collapsed", "expanded", "hover", "focus-visible"],
+  "spacing": { "itemGap": 12, "triggerPaddingY": 18, "triggerPaddingX": 24, "panelPaddingBottom": 18 },
+  "typography": { "question": { "token": "text-md-semibold", "font": "Inter", "size": 16, "weight": 600, "lineHeight": 22 }, "answer": { "token": "text-sm-regular", "font": "Inter", "size": 14, "weight": 400, "lineHeight": 22 } },
+  "color": { "default": { "bg": "#FFFFFF", "border": "#D8E6E2", "question": "#18232C", "answer": "#4A5568" } },
+  "behavior": { "transition": "grid-template-rows 200ms ease" },
+  "accessibility": { "triggerTag": "<h3><button aria-expanded aria-controls>", "panelRole": "region" }
+}
