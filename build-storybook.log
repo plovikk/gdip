@@ -1,0 +1,66 @@
+
+> code@1.0.0 build-storybook
+> storybook build --output-dir=C:\Users\user\AppData\Local\Temp\chromatic--20348-mL2NuD6yyHCr --stats-json=C:\Users\user\AppData\Local\Temp\chromatic--20348-mL2NuD6yyHCr
+
+
+[90m┌[39m  Building storybook v10.6.9
+[90m│[39m
+[32m◇[39m  Cleaning outputDir:
+[90m│[39m  [36mC:/Users/user/AppData/Local/Temp/chromatic--20348-mL2NuD6yyHCr[39m
+[90m│[39m
+[32m◇[39m  Loading presets
+[90m│[39m
+[32m◇[39m  Building manager..
+[90m│[39m
+[34m●[39m  Building open services..
+[90m│[39m
+[34m●[39m  Building preview..
+[90m│[39m  [43mVite[49m [36mvite v8.4.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 214 modules transformed.
+[90m│[39m
+[31m■[39m  [43mVite[49m [31m✗[39m Build failed in 4.73s
+[90m│[39m
+[31m■[39m  Failed to build the preview
+[90m│[39m
+[31m■[39m  [31mBuild failed with 1 error:
+
+[90m│[39m  [UNRESOLVED_IMPORT] Could not resolve '../styles/globals.css' in
+[90m│[39m  .storybook/preview.tsx
+[90m│[39m  ╭─[ .storybook/preview.tsx:1:8 ]
+[90m│[39m  │
+[90m│[39m  1 │ import "../styles/globals.css";
+[90m│[39m  │        ───────────┬───────────
+[90m│[39m  │                   ╰───────────── Module not found.
+[90m│[39m  │
+[90m│[39m  │ Help: '.storybook/preview.tsx' is imported by the following path:
+[90m│[39m  │         - .storybook/preview.tsx
+[90m│[39m  │         - \0virtual:/@storybook/builder-vite/project-annotations.js
+[90m│[39m  │         - \0virtual:/@storybook/builder-vite/vite-app.js
+[90m│[39m  │         - iframe.html
+[90m│[39m  ───╯
+[90m│[39m  [39m
+[90m│[39m  at aggregateBindingErrorsIntoJsError
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
+[90m│[39m  at unwrapBindingResult
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
+[90m│[39m  at #build
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
+[90m│[39m  at async buildEnvironment
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/vite/dist/node/chunks/node.js:35414:66)
+[90m│[39m  at async Object.build
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/vite/dist/node/chunks/node.js:35850:19)
+[90m│[39m  at async build
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/@storybook/builder-vite/dist/index.js:1683:290)
+[90m│[39m  at async Promise.all (index 0)
+[90m│[39m  at async buildStaticStandalone
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/core-server/index.js:7603:7)
+[90m│[39m  at async withTelemetry
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/_node-chunks/chunk-D3D6PF2F.js:142:12)
+[90m│[39m  at async build
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/bin/core.js:4821:3)
+[90m│[39m  at async _Command.<anonymous>
+[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/bin/core.js:5003:7)
+[90m│[39m
+[90m└[39m  Storybook exited with an error
+

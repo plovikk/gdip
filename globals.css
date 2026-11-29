@@ -1,4 +1,4 @@
-@import "../build/css/variables.css";
+@import "./build/css/variables.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
