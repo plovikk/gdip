@@ -1,12 +1,12 @@
 
 > code@1.0.0 build-storybook
-> storybook build --output-dir=C:\Users\user\AppData\Local\Temp\chromatic--20348-mL2NuD6yyHCr --stats-json=C:\Users\user\AppData\Local\Temp\chromatic--20348-mL2NuD6yyHCr
+> storybook build --output-dir=C:\Users\user\AppData\Local\Temp\chromatic--13128-RHBEBBx4vyhj --stats-json=C:\Users\user\AppData\Local\Temp\chromatic--13128-RHBEBBx4vyhj
 
 
 [90m┌[39m  Building storybook v10.6.9
 [90m│[39m
 [32m◇[39m  Cleaning outputDir:
-[90m│[39m  [36mC:/Users/user/AppData/Local/Temp/chromatic--20348-mL2NuD6yyHCr[39m
+[90m│[39m  [36mC:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj[39m
 [90m│[39m
 [32m◇[39m  Loading presets
 [90m│[39m
@@ -17,50 +17,141 @@
 [34m●[39m  Building preview..
 [90m│[39m  [43mVite[49m [36mvite v8.4.0 [32mbuilding client environment for production...[36m[39m
 transforming...
-✓ 214 modules transformed.
-[90m│[39m
-[31m■[39m  [43mVite[49m [31m✗[39m Build failed in 4.73s
-[90m│[39m
-[31m■[39m  Failed to build the preview
-[90m│[39m
-[31m■[39m  [31mBuild failed with 1 error:
+✓ 215 modules transformed.
+rendering chunks...
+computing gzip size...
+[90m│[39m  [43mVite[49m
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/context-C0qIqeS4.png
+[90m│[39m  6.11 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/styling-Bk6zjRzU.png
+[90m│[39m  7.23 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/iframe.html
+[90m│[39m  18.93 kB │ gzip:   5.32 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/docs---vsFbMi.png
+[90m│[39m  27.87 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/share-DGA-UcQf.png
+[90m│[39m  40.76 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/accessibility-W_h2acOZ.png
+[90m│[39m  42.33 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/figma-plugin-CH2hELiO.png
+[90m│[39m  44.24 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/theming-D6WJLNoW.png
+[90m│[39m  44.37 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/testing-cbzR9l9r.png
+[90m│[39m  49.31 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/addon-library-BWUCAmyN.png
+[90m│[39m  467.36 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Header-CzZBVs_w.css
+[90m│[39m  0.50 kB │ gzip:   0.29 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Button-C9QAnAgh.css
+[90m│[39m  0.51 kB │ gzip:   0.28 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Page-R7v0XIE6.css
+[90m│[39m  0.91 kB │ gzip:   0.39 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/iframe-u_62AhJt.css
+[90m│[39m  11.67 kB │ gzip:   2.64 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/iframe-BiEmB5IC.js
+[90m│[39m  0.04 kB │ gzip:   0.06 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/formatter-L2YTDE3Q-CdbQRXaD.js
+[90m│[39m  0.28 kB │ gzip:   0.23 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/jsx-runtime-DclU3Yl9.js
+[90m│[39m  0.43 kB │ gzip:   0.30 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Header.stories-CUcrd9SJ.js
+[90m│[39m  0.76 kB │ gzip:   0.44 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Badge-BRa57Zdc.js
+[90m│[39m  1.18 kB │ gzip:   0.68 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/rolldown-runtime-Dxh6kD9_.js
+[90m│[39m  1.26 kB │ gzip:   0.69 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Button.stories-X5cWckxD.js
+[90m│[39m  1.29 kB │ gzip:   0.53 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Button-CqPcveEQ.js
+[90m│[39m  1.37 kB │ gzip:   0.67 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/DocsRenderer-JROSPFPF-JoQ1lkDO.js
+[90m│[39m  1.49 kB │ gzip:   0.78 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Badge.stories-DZD1vr8j.js
+[90m│[39m  1.72 kB │ gzip:   0.65 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/preload-helper-DT1md7C8.js
+[90m│[39m  1.84 kB │ gzip:   0.96 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Button-Dt_lhTKN.js
+[90m│[39m  1.88 kB │ gzip:   0.93 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Header-nMF1dM9Y.js
+[90m│[39m  2.01 kB │ gzip:   0.87 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Button.stories-Bv7rFY3x.js
+[90m│[39m  2.85 kB │ gzip:   0.93 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Accordion.stories-XtpNJrlF.js
+[90m│[39m  2.93 kB │ gzip:   1.50 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Alert.stories-izJJcpVh.js
+[90m│[39m  3.19 kB │ gzip:   1.36 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Checkbox.stories-CxB-fEgz.js
+[90m│[39m  3.34 kB │ gzip:   1.48 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Switch.stories-Dgzx7tDS.js
+[90m│[39m  3.45 kB │ gzip:   1.51 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Page.stories-B8alfWpP.js
+[90m│[39m  3.67 kB │ gzip:   1.60 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/react-dom-C8jjSfcf.js
+[90m│[39m  3.90 kB │ gzip:   1.42 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/LikertScale.stories-6Rt_xmhN.js
+[90m│[39m  4.14 kB │ gzip:   1.84 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Input.stories-eTXUawWx.js
+[90m│[39m  4.60 kB │ gzip:   1.79 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Tabs.stories-Be19-LdY.js
+[90m│[39m  4.72 kB │ gzip:   1.93 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Modal.stories-CxsckeGc.js
+[90m│[39m  5.31 kB │ gzip:   2.03 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/TestCard.stories-COWvjy61.js
+[90m│[39m  6.11 kB │ gzip:   2.10 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Configure-XdNPfuUL.js
+[90m│[39m  27.22 kB │ gzip:  11.37 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/vite-inject-mocker-entry.js
+[90m│[39m  27.75 kB │ gzip:   9.65 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/matchers-JIUQ3HVY-DgCpSOpV.js
+[90m│[39m  28.75 kB │ gzip:   9.66 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/utils-DwUDvZeL.js
+[90m│[39m  29.92 kB │ gzip:   9.69 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/Color-6AOWCN3U-DrZ4VGm6.js
+[90m│[39m  30.27 kB │ gzip:  11.42 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/WithTooltip-CDUNV5IS-CLU7tdYC.js
+[90m│[39m  32.59 kB │ gzip:  11.39 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/syntaxhighlighter-4REYKNEV-BlvFvhN1.js
+[90m│[39m  75.66 kB │ gzip:  27.13 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/react-18-BTpEEoTY.js
+[90m│[39m  207.05 kB │ gzip:  65.06 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/axe-BycJgQNn.js
+[90m│[39m  660.49 kB │ gzip: 188.15 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/blocks-NHTxtLPE.js
+[90m│[39m  830.98 kB │ gzip: 265.74 kB
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj/assets/iframe-NdZpeTWT.js
+[90m│[39m  1,149.47 kB │ gzip: 327.68 kB
 
-[90m│[39m  [UNRESOLVED_IMPORT] Could not resolve '../styles/globals.css' in
-[90m│[39m  .storybook/preview.tsx
-[90m│[39m  ╭─[ .storybook/preview.tsx:1:8 ]
-[90m│[39m  │
-[90m│[39m  1 │ import "../styles/globals.css";
-[90m│[39m  │        ───────────┬───────────
-[90m│[39m  │                   ╰───────────── Module not found.
-[90m│[39m  │
-[90m│[39m  │ Help: '.storybook/preview.tsx' is imported by the following path:
-[90m│[39m  │         - .storybook/preview.tsx
-[90m│[39m  │         - \0virtual:/@storybook/builder-vite/project-annotations.js
-[90m│[39m  │         - \0virtual:/@storybook/builder-vite/vite-app.js
-[90m│[39m  │         - iframe.html
-[90m│[39m  ───╯
-[90m│[39m  [39m
-[90m│[39m  at aggregateBindingErrorsIntoJsError
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
-[90m│[39m  at unwrapBindingResult
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
-[90m│[39m  at #build
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
-[90m│[39m  at async buildEnvironment
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/vite/dist/node/chunks/node.js:35414:66)
-[90m│[39m  at async Object.build
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/vite/dist/node/chunks/node.js:35850:19)
-[90m│[39m  at async build
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/@storybook/builder-vite/dist/index.js:1683:290)
-[90m│[39m  at async Promise.all (index 0)
-[90m│[39m  at async buildStaticStandalone
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/core-server/index.js:7603:7)
-[90m│[39m  at async withTelemetry
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/_node-chunks/chunk-D3D6PF2F.js:142:12)
-[90m│[39m  at async build
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/bin/core.js:4821:3)
-[90m│[39m  at async _Command.<anonymous>
-[90m│[39m  (file:///Y:/%D0%A3%D1%87%D1%91%D0%B1%D0%B0/%D0%93%D0%94%D0%B8%D0%9F/9/code/node_modules/storybook/dist/bin/core.js:5003:7)
 [90m│[39m
-[90m└[39m  Storybook exited with an error
+[33m▲[39m  [43mVite[49m [33m[plugin builtin:vite-reporter]
+[90m│[39m  (!) Some chunks are larger than 500 kB after minification. Consider:
+[90m│[39m  - Using dynamic import() to code-split the application
+[90m│[39m  - Use build.rolldownOptions.output.codeSplitting to improve chunking:
+[90m│[39m  ]8;;https://rolldown.rs/reference/OutputOptions.codeSplittinghttps://rolldown.rs/reference/OutputOptions.codeSplitting]8;;
+[90m│[39m  - Adjust chunk size limit for this warning via
+[90m│[39m  build.chunkSizeWarningLimit.[39m
+[90m│[39m  [43mVite[49m [32m✓ built in 4.44s[39m
+[90m│[39m
+[33m▲[39m  [43mVite[49m [33m[PLUGIN_TIMINGS] JavaScript callbacks ran for 2.9s of the 4.4s[39m
+[90m│[39m  [33mbuild (66%).
+
+[90m│[39m  total  %build  calls  avg  max  callback
+[90m│[39m  -       -    215    -    -  plugin plugin-csf · transform
+[90m│[39m  -       -     14    -    -  plugin vite:asset · load
+
+[90m│[39m  A "-" means calls of that hook overlapped, so their times include
+[90m│[39m  other work.
+[90m│[39m  To see how much CPU time that hook uses, run the build with `node
+[90m│[39m  --cpu-prof`.
+
+[90m│[39m  Learn more at ]8;;https://rolldown.rs/reference/InputOptions.checks#bundlertimingshttps://rolldown.rs/reference/InputOptions.checks#bun...]8;;
+[90m│[39m  [39m
+[90m│[39m
+[34m●[39m  Preview stats written to
+[90m│[39m  [36mC:\Users\user\AppData\Local\Temp\chromatic--13128-RHBEBBx4vyhj\preview-stats.json[39m
+[90m│[39m
+[32m◇[39m  Output directory:
+[90m│[39m  C:/Users/user/AppData/Local/Temp/chromatic--13128-RHBEBBx4vyhj
+[90m│[39m
+[90m└[39m  Storybook build completed successfully
 
